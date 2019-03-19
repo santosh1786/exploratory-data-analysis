@@ -1,2 +1,3 @@
 - 2019-02-23: Add type hints
 - 2019-03-04: Update dependencies
+- 2019-03-19: Fix typo in docstring
